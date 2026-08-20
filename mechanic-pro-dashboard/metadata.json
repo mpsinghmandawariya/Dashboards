@@ -1,0 +1,6 @@
+{
+  "name": "Mechanic Pro Dashboard",
+  "description": "Operations & Service Pro dashboard for tracking live repair requests, active jobs, route navigation, client messaging, service history, and earnings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

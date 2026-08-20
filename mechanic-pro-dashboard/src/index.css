@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #F9F7F2;
+  --color-surface-bright: #FFFFFF;
+  --color-surface-dim: #EAE6DB;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F5F2EB;
+  --color-surface-container: #EFECE3;
+  --color-surface-container-high: #E6E2D7;
+  --color-surface-container-highest: #DDD8CC;
+  --color-surface-variant: #EBE7DD;
+  --color-on-surface: #1A1A1A;
+  --color-on-surface-variant: #59564E;
+  --color-inverse-surface: #1A1A1A;
+  --color-inverse-on-surface: #F9F7F2;
+
+  --color-outline: #1A1A1A1F;
+  --color-outline-variant: #D9D4C7;
+
+  --color-primary: #1A1A1A;
+  --color-on-primary: #F9F7F2;
+  --color-primary-container: #2A2A2A;
+  --color-on-primary-container: #ECE6D8;
+
+  --color-secondary: #8C4A2F;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #F4E8E1;
+  --color-on-secondary-container: #5C2615;
+
+  --color-success: #2A5A3B;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #E2ECE5;
+  --color-on-success-container: #143520;
+
+  --color-error: #9E2A2B;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #F9E2E2;
+  --color-on-error-container: #5C1213;
+
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  letter-spacing: -0.01em;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 350, 'GRAD' 0, 'opsz' 22;
+  user-select: none;
+}
+
+.material-symbols-fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 22;
+}
+
+/* Editorial subtle borders */
+.editorial-border {
+  border-color: rgba(26, 26, 26, 0.1);
+}
+
+.editorial-border-b {
+  border-bottom: 1px solid rgba(26, 26, 26, 0.1);
+}
+
+.editorial-border-r {
+  border-right: 1px solid rgba(26, 26, 26, 0.1);
+}
+
+.editorial-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(26, 26, 26, 0.08);
+  box-shadow: 0 1px 3px rgba(26, 26, 26, 0.03);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #F9F7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #D1CDC2;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1A1A1A;
+}
